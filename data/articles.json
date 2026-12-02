@@ -1,5 +1,52 @@
 [
   {
+    "id": "6a1e19ed2e49",
+    "title": "Upcoming Next.js December Security Release",
+    "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+    "sourceId": "nextjs-blog",
+    "publishedAt": "2026-12-01T18:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "nextjs"
+    ],
+    "excerpt": "Next.js is preparing a scheduled December security release for December 15, 2026."
+  },
+  {
+    "id": "f703f48cf0eb",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-01T16:27:59.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=50717029"
+  },
+  {
+    "id": "13bf5ab26af3",
+    "title": "What’s new in Svelte: December and November 2026",
+    "url": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
+    "sourceId": "svelte-blog",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "svelte"
+    ],
+    "excerpt": "I was busy and totally forgot to write November’s newsletter! But don’t you worry... This month’s post will cover two months’ worth of updates 😎 The biggest news came out of Svelte Summit in Ljubljana, where the community celebrated Svelte’s 10th birthday. Rich wrote up the highlights in…"
+  },
+  {
+    "id": "55d793bb25ab",
+    "title": "A month with JavaScript off by default",
+    "url": "https://javascriptweekly.com/issues/813",
+    "sourceId": "javascript-weekly",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "javascript"
+    ]
+  },
+  {
     "id": "bc6e4de80512",
     "title": "Nuxt v4.7.1",
     "url": "https://github.com/nuxt/nuxt/releases/tag/v4.7.1",
@@ -36,18 +83,6 @@
       "anthropic"
     ],
     "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
-  },
-  {
-    "id": "807ee2056220",
-    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-    "url": "https://unkernel.dev",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-11-28T03:19:20.000Z",
-    "category": "frontend",
-    "tags": [
-      "web-platform"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50674218"
   },
   {
     "id": "b8e6d58ec1d2",
@@ -302,17 +337,6 @@
     "tags": [
       "deepmind",
       "gemini"
-    ]
-  },
-  {
-    "id": "00a3012896f8",
-    "title": "How X (Twitter) is rebuilding its web app",
-    "url": "https://javascriptweekly.com/issues/810",
-    "sourceId": "javascript-weekly",
-    "publishedAt": "2026-11-10T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "javascript"
     ]
   },
   {
