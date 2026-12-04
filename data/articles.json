@@ -1,5 +1,17 @@
 [
   {
+    "id": "bb27c4d68420",
+    "title": "Announcing TypeScript 7.1 RC",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "sourceId": "typescript-blog",
+    "publishedAt": "2026-12-04T18:47:44.000Z",
+    "category": "frontend",
+    "tags": [
+      "typescript"
+    ],
+    "excerpt": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScript 7.1 Beta, we’ve shipped a number of additions, refinements, and performance improvements. Beyond…"
+  },
+  {
     "id": "5eca8860eaeb",
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "url": "https://huggingface.co/blog/qwen4",
