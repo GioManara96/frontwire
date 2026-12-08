@@ -1,5 +1,30 @@
 [
   {
+    "id": "27278bc47ba3",
+    "title": "Vite v8.4.2",
+    "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+    "sourceId": "vite-releases",
+    "publishedAt": "2026-12-08T07:59:37.000Z",
+    "category": "frontend",
+    "tags": [
+      "vite",
+      "release"
+    ],
+    "excerpt": "Features allow @vitejs/devtools 0.9 as peer deps (#24289) (54307dd) cli: plugin name on cli startup errors (#24309) (f728a5f) Bug Fixes deps: update all non-major dependencies (#24335) (98c7103) deps: update rolldown-related dependencies (#24341) (4d017ed) scanner: scan imports in Svelte…",
+    "contentHtml": "<h3>Features</h3>\n<ul>\n<li>allow <code>@vitejs/devtools</code> 0.9 as peer deps (<a href=\"https://github.com/vitejs/vite/issues/24289\">#24289</a>) (<a href=\"https://github.com/vitejs/vite/commit/54307dd110ffbeb56efd1738ef6afef0184836f1\">54307dd</a>)</li>\n<li><strong>cli:</strong> plugin name on cli startup errors (<a href=\"https://github.com/vitejs/vite/issues/24309\">#24309</a>) (<a href=\"https://github.com/vitejs/vite/commit/f728a5f3d3b50f4bbd6392c61a6067d8b488b3a0\">f728a5f</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>deps:</strong> update all non-major dependencies (<a href=\"https://github.com/vitejs/vite/issues/24335\">#24335</a>) (<a href=\"https://github.com/vitejs/vite/commit/98c71031821fe664ba8de27f24c2277d0e689c4e\">98c7103</a>)</li>\n<li><strong>deps:</strong> update rolldown-related dependencies (<a href=\"https://github.com/vitejs/vite/issues/24341\">#24341</a>) (<a href=\"https://github.com/vitejs/vite/commit/4d017ed3ff294b07718a0450f6c29e9ef3110ca8\">4d017ed</a>)</li>\n<li><strong>scanner:</strong> scan imports in Svelte components with <code>#snippet</code> (<a href=\"https://github.com/vitejs/vite/issues/24287\">#24287</a>) (<a href=\"https://github.com/vitejs/vite/commit/c126c33a8bf9d7b7ad0adce2a37d8b434c6a76c3\">c126c33</a>)</li>\n</ul>\n<h3>Performance Improvements</h3>\n<ul>\n<li><strong>build:</strong> skip native transform sourcemaps when <code>build.sourcemap</code> is false (<a href=\"https://github.com/vitejs/vite/issues/24337\">#24337</a>) (<a href=\"https://github.com/vitejs/vite/commit/1aaf22b72eac22f9234dd83ecb907beaabe0ab41\">1aaf22b</a>)</li>\n</ul>\n<h3>Miscellaneous Chores</h3>\n<ul>\n<li><strong>optimizer:</strong> update outdated esbuild references in scan comments (<a href=\"https://github.com/vitejs/vite/issues/24292\">#24292</a>) (<a href=\"https://github.com/vitejs/vite/commit/ce120fb5fb9b00155f9e1746d5a92905ef295d79\">ce120fb</a>)</li>\n<li>update virtual modules convention link (<a href=\"https://github.com/vitejs/vite/issues/24323\">#24323</a>) (<a href=\"https://github.com/vitejs/vite/commit/8b7606553a7d612079e02cd84858e60263f3aa3f\">8b76065</a>)</li>\n</ul>\n<h3>Code Refactoring</h3>\n<ul>\n<li><strong>scanner:</strong> reset <code>scriptRE</code> lastIndex before matching HTML scripts (<a href=\"https://github.com/vitejs/vite/issues/24304\">#24304</a>) (<a href=\"https://github.com/vitejs/vite/commit/1bec96efa7279f8730e8c210076f2b0db8a1d076\">1bec96e</a>)</li>\n</ul>\n<h3>Tests</h3>\n<ul>\n<li><strong>dev:</strong> add test for ModuleInfo.meta (<a href=\"https://github.com/vitejs/vite/issues/24342\">#24342</a>) (<a href=\"https://github.com/vitejs/vite/commit/9faa0e913ebff23f38cd42e89251d4d2aceeebb8\">9faa0e9</a>)</li>\n<li>use for-loop consistently over <code>test.for</code> and <code>test.each</code> (<a href=\"https://github.com/vitejs/vite/issues/24344\">#24344</a>) (<a href=\"https://github.com/vitejs/vite/commit/2b88f0c5c82699e8d600a6b39d5cd8bebe49d2d8\">2b88f0c</a>)</li>\n</ul>"
+  },
+  {
+    "id": "7a9e27f64eb3",
+    "title": "Why ESLint isn't being rewritten in Rust",
+    "url": "https://javascriptweekly.com/issues/814",
+    "sourceId": "javascript-weekly",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "javascript"
+    ]
+  },
+  {
     "id": "64493b894a5c",
     "title": "Next.js v16.5.1",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
@@ -385,17 +410,6 @@
     "excerpt": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
   },
   {
-    "id": "bbd598c18d75",
-    "title": "The top 10 things AI gets wrong in web development",
-    "url": "https://javascriptweekly.com/issues/811",
-    "sourceId": "javascript-weekly",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "javascript"
-    ]
-  },
-  {
     "id": "8ec21efa2c62",
     "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
     "url": "https://huggingface.co/blog/openrouter",
@@ -417,20 +431,6 @@
       "deepmind",
       "gemini"
     ]
-  },
-  {
-    "id": "8fdfafd36292",
-    "title": "Vite v8.3.8",
-    "url": "https://github.com/vitejs/vite/releases/tag/v8.3.8",
-    "sourceId": "vite-releases",
-    "publishedAt": "2026-11-11T02:46:37.000Z",
-    "category": "frontend",
-    "tags": [
-      "vite",
-      "release"
-    ],
-    "excerpt": "Bug Fixes build: keep magicString and ast in transform hook meta (#24012) (a3b28e8) bundled-dev: emit assets referenced by inline workers during load (#23103) (5e50bae) config: skip native loader compat checks for type-only imports (#24021) (e554294) css: reject CSS entrypoints when…",
-    "contentHtml": "<h3>Bug Fixes</h3>\n<ul>\n<li><strong>build:</strong> keep <code>magicString</code> and <code>ast</code> in transform hook meta (<a href=\"https://github.com/vitejs/vite/issues/24012\">#24012</a>) (<a href=\"https://github.com/vitejs/vite/commit/a3b28e8744ffae9abd018696ad4fc01b27ac71ce\">a3b28e8</a>)</li>\n<li><strong>bundled-dev:</strong> emit assets referenced by inline workers during load (<a href=\"https://github.com/vitejs/vite/issues/23103\">#23103</a>) (<a href=\"https://github.com/vitejs/vite/commit/5e50bae4bdfa123c25c4f5afcbb27efd96fcf681\">5e50bae</a>)</li>\n<li><strong>config:</strong> skip native loader compat checks for type-only imports (<a href=\"https://github.com/vitejs/vite/issues/24021\">#24021</a>) (<a href=\"https://github.com/vitejs/vite/commit/e5542942715b281ca5803554c43d48448d72d7f2\">e554294</a>)</li>\n<li><strong>css:</strong> reject CSS entrypoints when <code>build.cssCodeSplit: false</code> (<a href=\"https://github.com/vitejs/vite/issues/23112\">#23112</a>) (<a href=\"https://github.com/vitejs/vite/commit/e4ad62ba6523e889f988b6e882d9d81be7f26711\">e4ad62b</a>)</li>\n<li><strong>deps:</strong> update all non-major dependencies (<a href=\"https://github.com/vitejs/vite/issues/24027\">#24027</a>) (<a href=\"https://github.com/vitejs/vite/commit/a13aa045d1cf2a28e9a5dd2bcb008236f4eaf19a\">a13aa04</a>)</li>\n<li>hide console window when running <code>yarn config get</code> on Windows (<a href=\"https://github.com/vitejs/vite/issues/24013\">#24013</a>) (<a href=\"https://github.com/vitejs/vite/commit/3f6c4cdae3b7984840cc32ff6752a45736025406\">3f6c4cd</a>)</li>\n</ul>\n<h3>Performance Improvements</h3>\n<ul>\n<li><strong>css:</strong> import sass once instead of per file (<a href=\"https://github.com/vitejs/vite/issues/24041\">#24041</a>) (<a href=\"https://github.com/vitejs/vite/commit/db8b1190abbb7e30aad0055f97dde02d7ed504c7\">db8b119</a>)</li>\n<li>defer <code>net use</code> until a UNC path is resolved on Windows (<a href=\"https://github.com/vitejs/vite/issues/24014\">#24014</a>) (<a href=\"https://github.com/vitejs/vite/commit/b6430466c57f4783b707fd14a43c237082094081\">b643046</a>)</li>\n</ul>\n<h3>Miscellaneous Chores</h3>\n<ul>\n<li><strong>deps:</strong> update dependency @types/node to v26 (<a href=\"https://github.com/vitejs/vite/issues/24029\">#24029</a>) (<a href=\"https://github.com/vitejs/vite/commit/dd780cd761221a0c5fa4810335f0190ecb9c7294\">dd780cd</a>)</li>\n<li>enable vitest plugin in Oxlint (<a href=\"https://github.com/vitejs/vite/issues/24052\">#24052</a>) (<a href=\"https://github.com/vitejs/vite/commit/ce979e4c4be5f48c5862445ef124d863853e39b1\">ce979e4</a>)</li>\n<li>enable vitest style rules in Oxlint (<a href=\"https://github.com/vitejs/vite/issues/24053\">#24053</a>) (<a href=\"https://github.com/vitejs/vite/commit/b8c8270f3f01a9dbf02c336e7468bf6f1df0f5ad\">b8c8270</a>)</li>\n<li>revert \"fix(build): keep <code>magicString</code> and <code>ast</code> in transform hook meta (<a href=\"https://github.com/vitejs/vite/issues/24012\">#24012</a>)\" (<a href=\"https://github.com/vitejs/vite/issues/24065\">#24065</a>) (<a href=\"https://github.com/vitejs/vite/commit/afc44f0957f7ef52d27d5026200a289de374c215\">afc44f0</a>)</li>\n</ul>\n<h3>Code Refactoring</h3>\n<ul>\n<li><strong>optimizer:</strong> use non-capturing group for external types regex (<a href=\"https://github.com/vitejs/vite/issues/24048\">#24048</a>) (<a href=\"https://github.com/vitejs/vite/commit/ef2343355b29a3f389e4af51147b767331bd7a5b\">ef23433</a>)</li>\n</ul>\n<h3>Tests</h3>\n<ul>\n<li>avoid joining logs for assertion (<a href=\"https://github.com/vitejs/vite/issues/24057\">#24057</a>) (<a href=\"https://github.com/vitejs/vite/commit/fbb0a4e719fda240459aa54f872a89dc52473fe2\">fbb0a4e</a>)</li>\n</ul>"
   },
   {
     "id": "23e3bda13c4d",
