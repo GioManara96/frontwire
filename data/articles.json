@@ -1,5 +1,30 @@
 [
   {
+    "id": "a784a5303c50",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-11T21:12:51.000Z",
+    "category": "ai",
+    "tags": [
+      "openai",
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
+  },
+  {
+    "id": "c530ccf18939",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "sourceId": "openai-news",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "category": "ai",
+    "tags": [
+      "openai"
+    ],
+    "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
     "id": "351d3c53ebf7",
     "title": "How Next.js makes your apps safer, faster, and better with every release",
     "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release",
@@ -97,18 +122,6 @@
     ],
     "excerpt": "v16.5.1",
     "contentHtml": "<p>v16.5.1</p>"
-  },
-  {
-    "id": "f4f1a12d2074",
-    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "url": "https://wasmdroid.dev/",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-07T09:06:27.000Z",
-    "category": "frontend",
-    "tags": [
-      "web-platform"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50792971"
   },
   {
     "id": "bb27c4d68420",
