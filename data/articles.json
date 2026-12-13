@@ -433,17 +433,5 @@
     "tags": [
       "huggingface"
     ]
-  },
-  {
-    "id": "5b69826eead4",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "sourceId": "deepmind-blog",
-    "publishedAt": "2026-11-12T18:00:50.000Z",
-    "category": "ai",
-    "tags": [
-      "deepmind",
-      "gemini"
-    ]
   }
 ]
