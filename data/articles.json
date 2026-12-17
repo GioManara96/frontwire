@@ -14,6 +14,18 @@
     "contentHtml": "<p>v16.5.3</p>"
   },
   {
+    "id": "aca19848d698",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-16T20:07:25.000Z",
+    "category": "ai",
+    "tags": [
+      "gemini"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=50925298"
+  },
+  {
     "id": "426d0015ac99",
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -24,6 +36,18 @@
       "deepmind",
       "gemini"
     ]
+  },
+  {
+    "id": "de8fe66583ed",
+    "title": "Deprecating webpack support as Next.js moves to Turbopack",
+    "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+    "sourceId": "nextjs-blog",
+    "publishedAt": "2026-12-16T18:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "nextjs"
+    ],
+    "excerpt": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028."
   },
   {
     "id": "262ac7601f32",
@@ -189,19 +213,6 @@
     "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results…"
   },
   {
-    "id": "a784a5303c50",
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-11T21:12:51.000Z",
-    "category": "ai",
-    "tags": [
-      "openai",
-      "anthropic"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50859326"
-  },
-  {
     "id": "c530ccf18939",
     "title": "Introducing GPT‑6.3 Astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -310,18 +321,6 @@
     ],
     "excerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
     "contentHtml": "<p>For stable releases, please refer to <a href=\"https://github.com/vuejs/core/blob/main/CHANGELOG.md\">CHANGELOG.md</a> for details.<br />\nFor pre-releases, please refer to <a href=\"https://github.com/vuejs/core/blob/minor/CHANGELOG.md\">CHANGELOG.md</a> of the <code>minor</code> branch.</p>"
-  },
-  {
-    "id": "ac0cead7679a",
-    "title": "Native Languages in Next.js",
-    "url": "https://nextjs.org/blog/native-languages-in-nextjs",
-    "sourceId": "nextjs-blog",
-    "publishedAt": "2026-12-02T18:00:01.000Z",
-    "category": "frontend",
-    "tags": [
-      "nextjs"
-    ],
-    "excerpt": "Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go."
   },
   {
     "id": "12b3bc2b6c3c",
