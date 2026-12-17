@@ -1,5 +1,19 @@
 [
   {
+    "id": "ef48d5e1ea74",
+    "title": "TypeScript v7.1.2",
+    "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+    "sourceId": "typescript-releases",
+    "publishedAt": "2026-12-17T21:14:21.000Z",
+    "category": "frontend",
+    "tags": [
+      "typescript",
+      "release"
+    ],
+    "excerpt": "Downloads are available on npm.",
+    "contentHtml": "<p>Downloads are available on <a href=\"https://www.npmjs.com/package/typescript/v/7.1.2\">npm</a>.</p>"
+  },
+  {
     "id": "6d9927df02c4",
     "title": "Next.js v16.5.3",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
@@ -448,17 +462,5 @@
     ],
     "excerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
     "contentHtml": "<p>For stable releases, please refer to <a href=\"https://github.com/vuejs/core/blob/main/CHANGELOG.md\">CHANGELOG.md</a> for details.<br />\nFor pre-releases, please refer to <a href=\"https://github.com/vuejs/core/blob/minor/CHANGELOG.md\">CHANGELOG.md</a> of the <code>minor</code> branch.</p>"
-  },
-  {
-    "id": "8f6af8c44a4a",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "sourceId": "openai-news",
-    "publishedAt": "2026-11-17T17:45:00.000Z",
-    "category": "ai",
-    "tags": [
-      "openai"
-    ],
-    "excerpt": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
   }
 ]
