@@ -14,6 +14,17 @@
     "contentHtml": "<p>For stable releases, please refer to <a href=\"https://github.com/vuejs/core/blob/main/CHANGELOG.md\">CHANGELOG.md</a> for details.<br />\nFor pre-releases, please refer to <a href=\"https://github.com/vuejs/core/blob/minor/CHANGELOG.md\">CHANGELOG.md</a> of the <code>minor</code> branch.</p>"
   },
   {
+    "id": "69748ed58227",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "sourceId": "huggingface-blog",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "category": "ai",
+    "tags": [
+      "huggingface"
+    ]
+  },
+  {
     "id": "ef48d5e1ea74",
     "title": "TypeScript v7.1.2",
     "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
