@@ -1,5 +1,17 @@
 [
   {
+    "id": "c26f7d3e6897",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-19T22:47:07.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=50971112"
+  },
+  {
     "id": "7a882a17379f",
     "title": "Vue v3.5.48",
     "url": "https://github.com/vuejs/core/releases/tag/v3.5.48",
@@ -212,18 +224,6 @@
       "javascript",
       "vite"
     ]
-  },
-  {
-    "id": "f7e4c71be154",
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-14T12:40:17.000Z",
-    "category": "ai",
-    "tags": [
-      "deepseek"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50889013"
   },
   {
     "id": "0a9532d1de2d",
