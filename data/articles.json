@@ -1,5 +1,17 @@
 [
   {
+    "id": "96f349ad0804",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "sourceId": "simon-willison",
+    "publishedAt": "2026-12-21T23:47:39.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "excerpt": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic…"
+  },
+  {
     "id": "825cd33e4db9",
     "title": "Vite v8.4.5",
     "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
@@ -24,6 +36,18 @@
       "anthropic"
     ],
     "discussionUrl": "https://news.ycombinator.com/item?id=50983734"
+  },
+  {
+    "id": "7bcfd617ed67",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "sourceId": "openai-news",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "category": "ai",
+    "tags": [
+      "openai"
+    ],
+    "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
   },
   {
     "id": "49611ffbc691",
@@ -73,6 +97,18 @@
     "tags": [
       "huggingface"
     ]
+  },
+  {
+    "id": "c485b93310c3",
+    "title": "Announcing TypeScript 7.1",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "sourceId": "typescript-blog",
+    "publishedAt": "2026-12-17T21:19:39.000Z",
+    "category": "frontend",
+    "tags": [
+      "typescript"
+    ],
+    "excerpt": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler and type-checker (tsc) allows you to catch bugs early by checking your code for common issues…"
   },
   {
     "id": "ef48d5e1ea74",
