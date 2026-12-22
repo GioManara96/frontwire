@@ -1,5 +1,29 @@
 [
   {
+    "id": "485b3725f878",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "sourceId": "openai-news",
+    "publishedAt": "2026-12-22T19:00:00.000Z",
+    "category": "ai",
+    "tags": [
+      "openai"
+    ],
+    "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+    "id": "679a6df9f788",
+    "title": "Claude Opus 5.6 requires data retention by default",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-22T17:21:32.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51009951"
+  },
+  {
     "id": "7b8f6bed1537",
     "title": "Ask HN: Where did you move to from Claude Code",
     "url": "https://news.ycombinator.com/item?id=51002896",
@@ -59,18 +83,6 @@
     ],
     "excerpt": "Features css: support es2026 build target for lightningcss (#24533) (530dcb2) Bug Fixes build: close result on watch errors (#24226) (3626087) build: skip directories when locating license files (fix #24526) (#24530) (e7606b8) css: preserve bare query flags during stylesheet HMR (#24496) (ad574d1)…",
     "contentHtml": "<h3>Features</h3>\n<ul>\n<li><strong>css:</strong> support es2026 build target for lightningcss (<a href=\"https://github.com/vitejs/vite/issues/24533\">#24533</a>) (<a href=\"https://github.com/vitejs/vite/commit/530dcb2e2bd25f641d058c73b4bf23c0693d7b54\">530dcb2</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>build:</strong> close result on watch errors (<a href=\"https://github.com/vitejs/vite/issues/24226\">#24226</a>) (<a href=\"https://github.com/vitejs/vite/commit/362608769eb5e89c004b333cdbabcd31b1d4a32f\">3626087</a>)</li>\n<li><strong>build:</strong> skip directories when locating license files (fix <a href=\"https://github.com/vitejs/vite/issues/24526\">#24526</a>) (<a href=\"https://github.com/vitejs/vite/issues/24530\">#24530</a>) (<a href=\"https://github.com/vitejs/vite/commit/e7606b866480ee91a45ffa1945b3ee1fabba80a1\">e7606b8</a>)</li>\n<li><strong>css:</strong> preserve bare query flags during stylesheet HMR (<a href=\"https://github.com/vitejs/vite/issues/24496\">#24496</a>) (<a href=\"https://github.com/vitejs/vite/commit/ad574d13e4fefa0f88694468a82ab565dd7ce5ac\">ad574d1</a>)</li>\n<li><strong>deps:</strong> update all non-major dependencies (<a href=\"https://github.com/vitejs/vite/issues/24529\">#24529</a>) (<a href=\"https://github.com/vitejs/vite/commit/034c7fc2648c9d7a4fa3eb38fab4839cb53a2655\">034c7fc</a>)</li>\n<li><strong>deps:</strong> update rolldown-related dependencies (<a href=\"https://github.com/vitejs/vite/issues/24490\">#24490</a>) (<a href=\"https://github.com/vitejs/vite/commit/331f6e00fa69ac73d62162a3086bd30fdf55b9d9\">331f6e0</a>)</li>\n<li><strong>dev:</strong> enable sourcemap for native dynamic import vars plugin in dev (<a href=\"https://github.com/vitejs/vite/issues/24538\">#24538</a>) (<a href=\"https://github.com/vitejs/vite/commit/7cd712cd3aefdfa731c233ca54ef103551557d3f\">7cd712c</a>)</li>\n<li><strong>dev:</strong> forward <code>moduleType</code> to transform hooks from <code>this.load()</code> (<a href=\"https://github.com/vitejs/vite/issues/24459\">#24459</a>) (<a href=\"https://github.com/vitejs/vite/commit/7a9c074fb4904d3da95be163f2fa3415350c2782\">7a9c074</a>)</li>\n<li><strong>glob:</strong> only clear the current environment's glob matchers on buildStart (<a href=\"https://github.com/vitejs/vite/issues/24367\">#24367</a>) (<a href=\"https://github.com/vitejs/vite/commit/b4f527e05879fa5c817e4969901593998dac1161\">b4f527e</a>)</li>\n<li><strong>resolve:</strong> handle browser field false exclusion in resolvePackageEntry (<a href=\"https://github.com/vitejs/vite/issues/24522\">#24522</a>) (<a href=\"https://github.com/vitejs/vite/commit/4fb505c78b5c95281fa25f1300155fb5e6fd2ad1\">4fb505c</a>)</li>\n<li><strong>scanner:</strong> don't scan a file twice on Windows when it is also an entry (<a href=\"https://github.com/vitejs/vite/issues/24481\">#24481</a>) (<a href=\"https://github.com/vitejs/vite/commit/b59eb2e6a9d6296c934d781aac9a9b6bc0e7fc22\">b59eb2e</a>)</li>\n<li><strong>server:</strong> ignore directories in isFileReadable (<a href=\"https://github.com/vitejs/vite/issues/24414\">#24414</a>) (<a href=\"https://github.com/vitejs/vite/commit/2ac12eba2a23c2424092156227db8e1bef7a2c46\">2ac12eb</a>)</li>\n</ul>\n<h3>Performance Improvements</h3>\n<ul>\n<li><strong>build:</strong> avoid cloning hook options in <code>injectSsrFlag</code> (<a href=\"https://github.com/vitejs/vite/issues/24512\">#24512</a>) (<a href=\"https://github.com/vitejs/vite/commit/13e0abace379572f8549dadff48dd02875c27f74\">13e0aba</a>)</li>\n<li><strong>build:</strong> avoid quadratic entry chunk lookup in <code>vite:build-html</code> (<a href=\"https://github.com/vitejs/vite/issues/24478\">#24478</a>) (<a href=\"https://github.com/vitejs/vite/commit/9ec2b96c4844ed00171f19021079bff9fa7b0856\">9ec2b96</a>)</li>\n</ul>\n<h3>Miscellaneous Chores</h3>\n<ul>\n<li><strong>deps:</strong> update rolldown-related dependencies (<a href=\"https://github.com/vitejs/vite/issues/24528\">#24528</a>) (<a href=\"https://github.com/vitejs/vite/commit/6b1b9770f7c99de3742e80e382eae2f5958a376a\">6b1b977</a>)</li>\n</ul>\n<h3>Code Refactoring</h3>\n<ul>\n<li>remove unused resolver functions / parameters (<a href=\"https://github.com/vitejs/vite/issues/24537\">#24537</a>) (<a href=\"https://github.com/vitejs/vite/commit/ca567c5eb3afef7faabd194297367c060891c298\">ca567c5</a>)</li>\n<li>use <code>inlineChunks</code> instead of deprecated <code>experimentalInlineCommonChunks</code> (<a href=\"https://github.com/vitejs/vite/issues/24493\">#24493</a>) (<a href=\"https://github.com/vitejs/vite/commit/e0f3ec9b32fbea0d86f9053f9bd06691fd4b0737\">e0f3ec9</a>)</li>\n</ul>\n<h3>Tests</h3>\n<ul>\n<li><strong>build:</strong> add CSS reference assertions (<a href=\"https://github.com/vitejs/vite/issues/24460\">#24460</a>) (<a href=\"https://github.com/vitejs/vite/commit/25517bc10862ddcf6e72a56c4ad48d6d8e1ec3b8\">25517bc</a>)</li>\n<li>pass timeout as number to <code>vi.waitFor</code> (<a href=\"https://github.com/vitejs/vite/issues/24502\">#24502</a>) (<a href=\"https://github.com/vitejs/vite/commit/e89f649086e1fe3b5a8fa73185bffafdae01ed41\">e89f649</a>)</li>\n</ul>"
-  },
-  {
-    "id": "c4a09bbe00e8",
-    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-21T00:50:08.000Z",
-    "category": "ai",
-    "tags": [
-      "anthropic"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50983734"
   },
   {
     "id": "7bcfd617ed67",
