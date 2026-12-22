@@ -1,5 +1,40 @@
 [
   {
+    "id": "7b8f6bed1537",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-22T07:21:28.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
+  },
+  {
+    "id": "e7c82686d6d9",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-22T02:25:42.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51000903"
+  },
+  {
+    "id": "636e068e8f80",
+    "title": "Bun 1.5 compiles JavaScript to machine code",
+    "url": "https://javascriptweekly.com/issues/816",
+    "sourceId": "javascript-weekly",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "javascript"
+    ]
+  },
+  {
     "id": "96f349ad0804",
     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -48,30 +83,6 @@
       "openai"
     ],
     "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-  },
-  {
-    "id": "49611ffbc691",
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-20T07:48:49.000Z",
-    "category": "frontend",
-    "tags": [
-      "typescript"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50974454"
-  },
-  {
-    "id": "645af50809bc",
-    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-20T02:44:21.000Z",
-    "category": "ai",
-    "tags": [
-      "deepseek"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=50972876"
   },
   {
     "id": "7a882a17379f",
@@ -433,17 +444,6 @@
       "svelte"
     ],
     "excerpt": "I was busy and totally forgot to write November’s newsletter! But don’t you worry... This month’s post will cover two months’ worth of updates 😎 The biggest news came out of Svelte Summit in Ljubljana, where the community celebrated Svelte’s 10th birthday. Rich wrote up the highlights in…"
-  },
-  {
-    "id": "55d793bb25ab",
-    "title": "A month with JavaScript off by default",
-    "url": "https://javascriptweekly.com/issues/813",
-    "sourceId": "javascript-weekly",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "javascript"
-    ]
   },
   {
     "id": "bc6e4de80512",
