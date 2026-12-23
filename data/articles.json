@@ -1,5 +1,17 @@
 [
   {
+    "id": "8a1c10d73063",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-23T13:19:20.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
+  },
+  {
     "id": "485b3725f878",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -34,18 +46,6 @@
       "anthropic"
     ],
     "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
-  },
-  {
-    "id": "e7c82686d6d9",
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "url": "https://news.ycombinator.com/item?id=51000903",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-22T02:25:42.000Z",
-    "category": "ai",
-    "tags": [
-      "anthropic"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=51000903"
   },
   {
     "id": "636e068e8f80",
