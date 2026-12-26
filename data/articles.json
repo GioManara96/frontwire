@@ -1,5 +1,17 @@
 [
   {
+    "id": "1259f653ad58",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-25T19:58:31.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51053188"
+  },
+  {
     "id": "99c1cc26f3ee",
     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "url": "https://github.com/openai/codex/issues/70477",
@@ -36,18 +48,6 @@
     ],
     "excerpt": "Bug Fixes asset: cache built URLs by inlining policy (#24384) (e2abf05) asset: check the loaded module when deciding whether to inline an entry asset (#24278) (46e06b1) bundled-dev: don't lose an update when a page connects after it (#24560) (d36ac00) config: preserve true when merging…",
     "contentHtml": "<h3>Bug Fixes</h3>\n<ul>\n<li><strong>asset:</strong> cache built URLs by inlining policy (<a href=\"https://github.com/vitejs/vite/issues/24384\">#24384</a>) (<a href=\"https://github.com/vitejs/vite/commit/e2abf053df53b730d45fc763ce84a24589a34a6f\">e2abf05</a>)</li>\n<li><strong>asset:</strong> check the loaded module when deciding whether to inline an entry asset (<a href=\"https://github.com/vitejs/vite/issues/24278\">#24278</a>) (<a href=\"https://github.com/vitejs/vite/commit/46e06b19a2c4052e51b7a40f60644c0a1e2eccda\">46e06b1</a>)</li>\n<li><strong>bundled-dev:</strong> don't lose an update when a page connects after it (<a href=\"https://github.com/vitejs/vite/issues/24560\">#24560</a>) (<a href=\"https://github.com/vitejs/vite/commit/d36ac00297d4a52420d3e6c19b62656422ff0529\">d36ac00</a>)</li>\n<li><strong>config:</strong> preserve <code>true</code> when merging <code>preview.allowedHosts</code> (<a href=\"https://github.com/vitejs/vite/issues/24589\">#24589</a>) (<a href=\"https://github.com/vitejs/vite/commit/4ad9d1814565a4238e6d4096c097e224074b86a1\">4ad9d18</a>)</li>\n<li><strong>css:</strong> hit the same-dir fast path in rebaseUrls on Windows (<a href=\"https://github.com/vitejs/vite/issues/24510\">#24510</a>) (<a href=\"https://github.com/vitejs/vite/commit/3a69deb7a5901cf89840f162af8829bdc556e839\">3a69deb</a>)</li>\n<li><strong>deps:</strong> update rolldown-related dependencies (<a href=\"https://github.com/vitejs/vite/issues/24590\">#24590</a>) (<a href=\"https://github.com/vitejs/vite/commit/e4ab1de14b3ebcdf5c8de68c64635295c165b9a1\">e4ab1de</a>)</li>\n<li><strong>dev:</strong> don't inject <code>require()</code> into files without import or export (<a href=\"https://github.com/vitejs/vite/issues/24555\">#24555</a>) (<a href=\"https://github.com/vitejs/vite/commit/e911e790d353f6849e5861cdea657f1ced694362\">e911e79</a>)</li>\n<li><strong>dev:</strong> lower standard decorators by default (<a href=\"https://github.com/vitejs/vite/issues/24557\">#24557</a>) (<a href=\"https://github.com/vitejs/vite/commit/f123b1dcfd4c7a2c18c0e3a317f330989190c4ea\">f123b1d</a>)</li>\n<li><strong>wasm:</strong> handle reserved export names (<a href=\"https://github.com/vitejs/vite/issues/24549\">#24549</a>) (<a href=\"https://github.com/vitejs/vite/commit/52ae00d49dfed4435783c44792503f85e5b84f6a\">52ae00d</a>)</li>\n</ul>\n<h3>Code Refactoring</h3>\n<ul>\n<li><strong>bundled-dev:</strong> remove client IDs from HMR (<a href=\"https://github.com/vitejs/vite/issues/24579\">#24579</a>) (<a href=\"https://github.com/vitejs/vite/commit/290ee08d0669e6f06d74998b7c5676d4c24e5a86\">290ee08</a>)</li>\n</ul>\n<h3>Tests</h3>\n<ul>\n<li><strong>build:</strong> fix flaky watch mode <code>closeBundle</code> test (<a href=\"https://github.com/vitejs/vite/issues/24574\">#24574</a>) (<a href=\"https://github.com/vitejs/vite/commit/073b941dd08ccbc0c4211bd43e5b3f6c2c47de76\">073b941</a>)</li>\n<li><strong>resolve:</strong> cover link targets with 8.3 short names (<a href=\"https://github.com/vitejs/vite/issues/24256\">#24256</a>) (<a href=\"https://github.com/vitejs/vite/commit/615bd3b3586c1f5fe4d7f32cda7837577e1735af\">615bd3b</a>)</li>\n</ul>"
-  },
-  {
-    "id": "8a1c10d73063",
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-23T13:19:20.000Z",
-    "category": "ai",
-    "tags": [
-      "anthropic"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
   },
   {
     "id": "485b3725f878",
