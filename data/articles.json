@@ -444,17 +444,5 @@
       "vite",
       "web-platform"
     ]
-  },
-  {
-    "id": "13bf5ab26af3",
-    "title": "What’s new in Svelte: December and November 2026",
-    "url": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
-    "sourceId": "svelte-blog",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "svelte"
-    ],
-    "excerpt": "I was busy and totally forgot to write November’s newsletter! But don’t you worry... This month’s post will cover two months’ worth of updates 😎 The biggest news came out of Svelte Summit in Ljubljana, where the community celebrated Svelte’s 10th birthday. Rich wrote up the highlights in…"
   }
 ]
