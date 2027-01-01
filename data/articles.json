@@ -1,5 +1,43 @@
 [
   {
+    "id": "0b74ad8a2e72",
+    "title": "Vue v3.5.49",
+    "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+    "sourceId": "vue-releases",
+    "publishedAt": "2027-01-01T01:37:42.000Z",
+    "category": "frontend",
+    "tags": [
+      "vue",
+      "release"
+    ],
+    "excerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
+    "contentHtml": "<p>For stable releases, please refer to <a href=\"https://github.com/vuejs/core/blob/main/CHANGELOG.md\">CHANGELOG.md</a> for details.<br />\nFor pre-releases, please refer to <a href=\"https://github.com/vuejs/core/blob/minor/CHANGELOG.md\">CHANGELOG.md</a> of the <code>minor</code> branch.</p>"
+  },
+  {
+    "id": "9bcb77468021",
+    "title": "What’s new in Svelte: January 2027",
+    "url": "https://svelte.dev/blog/whats-new-in-svelte-january-2027",
+    "sourceId": "svelte-blog",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "category": "frontend",
+    "tags": [
+      "svelte"
+    ],
+    "excerpt": "Happy New Year, y’all! TypeScript 7 support landed across SvelteKit, svelte-check, the VS Code extension and @sveltejs/package. December was also about cleaning house: Svelte 5.62 deprecates a bunch of legacy syntax (actions, class: directives and legacy mode, to name a few), and the CLI got new…"
+  },
+  {
+    "id": "61c0c50aa96c",
+    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "sourceId": "hackernews",
+    "publishedAt": "2026-12-31T21:12:35.000Z",
+    "category": "ai",
+    "tags": [
+      "anthropic"
+    ],
+    "discussionUrl": "https://news.ycombinator.com/item?id=51138850"
+  },
+  {
     "id": "c8c4d7fcfaf9",
     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -22,18 +60,6 @@
       "anthropic"
     ],
     "discussionUrl": "https://news.ycombinator.com/item?id=51053188"
-  },
-  {
-    "id": "99c1cc26f3ee",
-    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-    "url": "https://github.com/openai/codex/issues/70477",
-    "sourceId": "hackernews",
-    "publishedAt": "2026-12-24T20:02:13.000Z",
-    "category": "ai",
-    "tags": [
-      "openai"
-    ],
-    "discussionUrl": "https://news.ycombinator.com/item?id=51042083"
   },
   {
     "id": "66cc6720c981",
@@ -419,30 +445,5 @@
     ],
     "excerpt": "For stable releases, please refer to CHANGELOG.md for details. For pre-releases, please refer to CHANGELOG.md of the minor branch.",
     "contentHtml": "<p>For stable releases, please refer to <a href=\"https://github.com/vuejs/core/blob/main/CHANGELOG.md\">CHANGELOG.md</a> for details.<br />\nFor pre-releases, please refer to <a href=\"https://github.com/vuejs/core/blob/minor/CHANGELOG.md\">CHANGELOG.md</a> of the <code>minor</code> branch.</p>"
-  },
-  {
-    "id": "12b3bc2b6c3c",
-    "title": "Why do sites all look the same, and is AI making it worse?",
-    "url": "https://frontendfoc.us/issues/769",
-    "sourceId": "frontend-focus",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "web-platform"
-    ]
-  },
-  {
-    "id": "dad5cbef4107",
-    "title": "This Week In React #308: Next.js, Storybook, Security, RSC, INP, Hyper Elements, GTKX, RTK, Immer, Jotai | NitroUI, Expo Router, Fabric, RTL, DevTools, Zalando, Safe Areas, Metro, Agents | Effect, Vite, CSS, Node.js, tidy, Rolldown",
-    "url": "https://thisweekinreact.com/newsletter/308",
-    "sourceId": "this-week-in-react",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "category": "frontend",
-    "tags": [
-      "react",
-      "nextjs",
-      "vite",
-      "web-platform"
-    ]
   }
 ]
